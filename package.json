@@ -1,0 +1,21 @@
+{
+  "name": "static-bloom",
+  "displayName": "Static Bloom",
+  "description": "A dark minimal VS Code theme with teal accents and a botanical bloom palette.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.120.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Static Bloom",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Static Bloom-color-theme.json"
+      }
+    ]
+  }
+}
